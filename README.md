@@ -18,6 +18,8 @@ Blank:       1
 Rejected:    2
 ```
 
+![Output of the example run](screenshots/example-run.png)
+
 The removed rows (`customers.removed.csv`), with the line number in the original file:
 
 | line | reason | Name | Email |
